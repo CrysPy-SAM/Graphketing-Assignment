@@ -30,8 +30,7 @@ A REST API for managing projects, assigning tasks, and tracking team progress. B
 
 The API uses Node.js ES modules, Express 5, the `pg` PostgreSQL driver, Zod validation, bcrypt password hashing, and JWT bearer authentication. Jest and Supertest exercise the HTTP API against PostgreSQL.
 
-## Quick start with Docker
-
+## Quick start with D
 Install Docker with the Compose plugin and clone the [Graphketing-Assignment repository](https://github.com/CrysPy-SAM/Graphketing-Assignment).
 
 ```sh
